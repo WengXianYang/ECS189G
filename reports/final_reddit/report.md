@@ -23,6 +23,12 @@ Pairs: `reddit/reddit_pairs.csv`
 | claude-haiku-5-5 | zero_shot | stated      | 500 |      0.504 |      0.4603 |      0.5476 |               nan |               0 |  0.2552 | 0.0656 |  0.5171 | 0.4837 |      0.5689 |                   216.236 |
 | embedding        | baseline  | prob        | 500 |      0.514 |      0.4703 |      0.5575 |               nan |               0 |  0.2902 | 0.1405 |  0.5046 | 0.4899 |      0.6494 |                   226.486 |
 | features         | baseline  | prob        | 500 |      0.5   |      0.4563 |      0.5437 |               nan |               0 |  0.2757 | 0.1515 |  0.5534 | 0.4589 |      0.6515 |                   244.256 |
+| gpt-6-luna       | few_shot  | combined    | 500 |      0.488 |      0.4444 |      0.5317 |               nan |               0 |  0.3113 | 0.2321 |  0.5287 | 0.4797 |      0.7201 |                   213.736 |
+| gpt-6-luna       | few_shot  | consistency | 500 |      0.488 |      0.4444 |      0.5317 |               nan |               0 |  0.44   | 0.396  |  0.5224 | 0.4866 |      0.884  |                   200.146 |
+| gpt-6-luna       | few_shot  | stated      | 500 |      0.488 |      0.4444 |      0.5317 |               nan |               0 |  0.2538 | 0.0688 |  0.5257 | 0.4816 |      0.5562 |                   213.736 |
+| gpt-6-luna       | zero_shot | combined    | 500 |      0.5   |      0.4563 |      0.5437 |               nan |               0 |  0.3097 | 0.2274 |  0.5337 | 0.4656 |      0.7274 |                   203.948 |
+| gpt-6-luna       | zero_shot | consistency | 500 |      0.51  |      0.4663 |      0.5536 |               nan |               0 |  0.4435 | 0.397  |  0.498  | 0.4848 |      0.901  |                   192.644 |
+| gpt-6-luna       | zero_shot | stated      | 500 |      0.5   |      0.4563 |      0.5437 |               nan |               0 |  0.2521 | 0.0552 |  0.532  | 0.4669 |      0.5539 |                   203.948 |
 | qwen3.6:35b      | few_shot  | combined    | 500 |      0.53  |      0.4862 |      0.5734 |               nan |               0 |  0.2923 | 0.1777 |  0.5011 | 0.4627 |      0.7077 |                   182.486 |
 | qwen3.6:35b      | few_shot  | consistency | 500 |      0.528 |      0.4842 |      0.5714 |               nan |               0 |  0.3407 | 0.2613 |  0.5151 | 0.4658 |      0.7893 |                   180.718 |
 | qwen3.6:35b      | few_shot  | stated      | 500 |      0.522 |      0.4782 |      0.5654 |               nan |               0 |  0.2664 | 0.117  |  0.4999 | 0.4748 |      0.6285 |                   185.552 |
@@ -51,6 +57,8 @@ Pairs: `reddit/reddit_pairs.csv`
 | claude-haiku-5-5 | few_shot  |     500 |              0.654  |               0.337 |
 | claude-haiku-5-5 | reasoning |     500 |              0.81   |               0.451 |
 | claude-haiku-5-5 | zero_shot |     500 |              0.726  |               0.423 |
+| gpt-6-luna       | few_shot  |     500 |              0.768  |               0.442 |
+| gpt-6-luna       | zero_shot |     500 |              0.802  |               0.453 |
 | qwen3.6:35b      | few_shot  |     500 |              0.792  |               0.5   |
 | qwen3.6:35b      | zero_shot |     500 |              0.784  |               0.496 |
 | qwen3.8:27b      | reasoning |     500 |              0.748  |               0.504 |
@@ -79,6 +87,12 @@ Pairs: `reddit/reddit_pairs.csv`
 | claude-haiku-5-5 | zero_shot | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
 | embedding        | baseline  | prob        |          0.8 |   0.50031 |      0.998 |               499 |         0.51503 |            226.902   |           226.448 |               0.998 |
 | features         | baseline  | prob        |          0.8 |   0.73446 |      0.242 |               121 |         0.57851 |            163.141   |            39.48  |               0.242 |
+| gpt-6-luna       | few_shot  | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
+| gpt-6-luna       | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
+| gpt-6-luna       | few_shot  | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
+| gpt-6-luna       | zero_shot | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
+| gpt-6-luna       | zero_shot | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
+| gpt-6-luna       | zero_shot | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
 | qwen3.6:35b      | few_shot  | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
 | qwen3.6:35b      | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
 | qwen3.6:35b      | few_shot  | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |

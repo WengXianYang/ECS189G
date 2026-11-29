@@ -6,6 +6,8 @@ qwen3.6:35b / zero_shot,claude-haiku-5-5 / reasoning,500,0.526,0.49,0.0360000000
 qwen3.6:35b / zero_shot,claude-haiku-5-5 / zero_shot,500,0.526,0.504,0.02200000000000002,71,60,0.3823543213561345,best vs others,1.0
 qwen3.6:35b / zero_shot,embedding / baseline,500,0.526,0.514,0.01200000000000001,129,123,0.7528558242758778,best vs others,1.0
 qwen3.6:35b / zero_shot,features / baseline,500,0.526,0.5,0.026000000000000023,142,129,0.46609841295893795,best vs others,1.0
+qwen3.6:35b / zero_shot,gpt-6-luna / few_shot,500,0.526,0.488,0.038000000000000034,83,64,0.13737776624912393,best vs others,1.0
+qwen3.6:35b / zero_shot,gpt-6-luna / zero_shot,500,0.526,0.5,0.026000000000000023,81,68,0.3255803804994353,best vs others,1.0
 qwen3.6:35b / zero_shot,qwen3.6:35b / few_shot,500,0.526,0.522,0.0040000000000000036,43,41,0.9132023622245978,best vs others,1.0
 qwen3.6:35b / zero_shot,qwen3.8:27b / reasoning,500,0.526,0.522,0.0040000000000000036,87,85,0.9392502353738341,best vs others,1.0
 qwen3.6:35b / zero_shot,qwen3:14b / few_shot,500,0.526,0.512,0.014000000000000012,86,79,0.6405622342031339,best vs others,1.0
@@ -14,6 +16,7 @@ qwen3.6:35b / zero_shot,qwen3:14b / zero_shot,500,0.526,0.514,0.0120000000000000
 claude-fable-5-2 / few_shot,claude-fable-5-2 / zero_shot,500,0.524,0.512,0.01200000000000001,31,25,0.5044037600228255,few_shot vs zero_shot,1.0
 claude-haiku-5-5 / reasoning,claude-haiku-5-5 / zero_shot,500,0.49,0.504,-0.014000000000000012,55,62,0.5792902501877029,reasoning vs zero_shot,1.0
 claude-haiku-5-5 / few_shot,claude-haiku-5-5 / zero_shot,500,0.508,0.504,0.0040000000000000036,66,64,0.9301553393082155,few_shot vs zero_shot,1.0
+gpt-6-luna / few_shot,gpt-6-luna / zero_shot,500,0.488,0.5,-0.01200000000000001,37,43,0.5764306261883931,few_shot vs zero_shot,1.0
 qwen3.6:35b / few_shot,qwen3.6:35b / zero_shot,500,0.522,0.526,-0.0040000000000000036,41,43,0.9132023622245978,few_shot vs zero_shot,1.0
 qwen3:14b / reasoning,qwen3:14b / zero_shot,500,0.502,0.514,-0.01200000000000001,52,58,0.6337556480191592,reasoning vs zero_shot,1.0
 qwen3:14b / few_shot,qwen3:14b / zero_shot,500,0.512,0.514,-0.0020000000000000018,40,41,1.0,few_shot vs zero_shot,1.0

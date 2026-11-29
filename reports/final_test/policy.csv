@@ -16,6 +16,15 @@ claude-haiku-5-5,zero_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 claude-haiku-5-5,zero_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
 embedding,baseline,prob,0.8,0.500314,1.0,1543,0.5301360985093972,0.0018322916396629942,0.0018322916396629942,1.0
 features,baseline,prob,0.8,0.7344550000000001,0.11730395333765392,181,0.5911602209944752,0.0014202983425414366,0.00016660661049902787,0.11730395333765392
+gpt-6-luna,few_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,few_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,few_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,reasoning,combined,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,reasoning,consistency,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,reasoning,stated,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,zero_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,zero_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
+gpt-6-luna,zero_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,few_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,few_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,few_shot,stated,0.8,inf,0.0,0,,,0.0,0.0

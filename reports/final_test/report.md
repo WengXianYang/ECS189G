@@ -23,6 +23,15 @@ Pairs: `xian_data_prep/outputs/upworthy_test.csv`
 | claude-haiku-5-5 | zero_shot | stated      | 1543 |     0.5515 |      0.5266 |      0.5762 |            0.6364 |             440 |  0.2462 | 0.0163 |  0.5451 | 0.4128 |      0.5586 |                    0.0016 |
 | embedding        | baseline  | prob        | 1543 |     0.5301 |      0.5052 |      0.5549 |            0.5591 |             440 |  0.3015 | 0.1535 |  0.4965 | 0.4785 |      0.6833 |                    0.0018 |
 | features         | baseline  | prob        | 1543 |     0.5068 |      0.4819 |      0.5317 |            0.5159 |             440 |  0.2659 | 0.1026 |  0.5084 | 0.4759 |      0.6071 |                    0.0019 |
+| gpt-6-luna       | few_shot  | combined    | 1543 |     0.5599 |      0.5351 |      0.5845 |            0.625  |             440 |  0.2865 | 0.1834 |  0.5473 | 0.4034 |      0.7309 |                    0.0016 |
+| gpt-6-luna       | few_shot  | consistency | 1543 |     0.5535 |      0.5286 |      0.5781 |            0.5977 |             440 |  0.3885 | 0.3305 |  0.523  | 0.4328 |      0.8814 |                    0.0016 |
+| gpt-6-luna       | few_shot  | stated      | 1543 |     0.5599 |      0.5351 |      0.5845 |            0.625  |             440 |  0.2456 | 0.0339 |  0.5475 | 0.4032 |      0.5804 |                    0.0016 |
+| gpt-6-luna       | reasoning | combined    | 1543 |     0.5606 |      0.5357 |      0.5852 |            0.6227 |             440 |  0.2815 | 0.1776 |  0.5558 | 0.3953 |      0.7375 |                    0.0016 |
+| gpt-6-luna       | reasoning | consistency | 1543 |     0.5489 |      0.524  |      0.5736 |            0.6091 |             440 |  0.3803 | 0.3412 |  0.5538 | 0.4214 |      0.8901 |                    0.0016 |
+| gpt-6-luna       | reasoning | stated      | 1543 |     0.5606 |      0.5357 |      0.5852 |            0.6227 |             440 |  0.2444 | 0.0258 |  0.5563 | 0.3952 |      0.5849 |                    0.0016 |
+| gpt-6-luna       | zero_shot | combined    | 1543 |     0.5749 |      0.55   |      0.5993 |            0.6432 |             440 |  0.2809 | 0.1786 |  0.5431 | 0.3825 |      0.7436 |                    0.0015 |
+| gpt-6-luna       | zero_shot | consistency | 1543 |     0.5625 |      0.5377 |      0.5871 |            0.6205 |             440 |  0.3808 | 0.3357 |  0.5377 | 0.4278 |      0.8983 |                    0.0016 |
+| gpt-6-luna       | zero_shot | stated      | 1543 |     0.5749 |      0.55   |      0.5993 |            0.6432 |             440 |  0.2431 | 0.0215 |  0.5432 | 0.3823 |      0.5889 |                    0.0015 |
 | qwen3.6:35b      | few_shot  | combined    | 1543 |     0.5762 |      0.5513 |      0.6006 |            0.6682 |             440 |  0.2602 | 0.1221 |  0.5662 | 0.3683 |      0.6983 |                    0.0014 |
 | qwen3.6:35b      | few_shot  | consistency | 1543 |     0.5742 |      0.5494 |      0.5987 |            0.6636 |             440 |  0.2922 | 0.1984 |  0.5666 | 0.3708 |      0.7726 |                    0.0014 |
 | qwen3.6:35b      | few_shot  | stated      | 1543 |     0.5645 |      0.5396 |      0.589  |            0.6477 |             440 |  0.2466 | 0.0618 |  0.568  | 0.3802 |      0.6257 |                    0.0015 |
@@ -51,6 +60,9 @@ Pairs: `xian_data_prep/outputs/upworthy_test.csv`
 | claude-haiku-5-5 | few_shot  |    1543 |              0.6241 |              0.397  |
 | claude-haiku-5-5 | reasoning |    1543 |              0.7861 |              0.452  |
 | claude-haiku-5-5 | zero_shot |    1543 |              0.6863 |              0.4514 |
+| gpt-6-luna       | few_shot  |    1543 |              0.7628 |              0.4631 |
+| gpt-6-luna       | reasoning |    1543 |              0.7802 |              0.4533 |
+| gpt-6-luna       | zero_shot |    1543 |              0.7965 |              0.476  |
 | qwen3.6:35b      | few_shot  |    1543 |              0.6857 |              0.5347 |
 | qwen3.6:35b      | zero_shot |    1543 |              0.6954 |              0.4507 |
 | qwen3.8:27b      | reasoning |    1543 |              0.79   |              0.4734 |
@@ -79,6 +91,15 @@ Pairs: `xian_data_prep/outputs/upworthy_test.csv`
 | claude-haiku-5-5 | zero_shot | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | embedding        | baseline  | prob        |          0.8 |   0.50031 |    1       |              1543 |         0.53014 |              0.00183 |           0.00183 |             1       |
 | features         | baseline  | prob        |          0.8 |   0.73446 |    0.1173  |               181 |         0.59116 |              0.00142 |           0.00017 |             0.1173  |
+| gpt-6-luna       | few_shot  | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | few_shot  | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | few_shot  | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | reasoning | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | reasoning | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | reasoning | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | zero_shot | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | zero_shot | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| gpt-6-luna       | zero_shot | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3.6:35b      | few_shot  | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3.6:35b      | few_shot  | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3.6:35b      | few_shot  | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
