@@ -8,8 +8,8 @@ where python >nul 2>nul || set PY=py
 powercfg /change standby-timeout-ac 0
 powercfg /change hibernate-timeout-ac 0
 
-%PY% qwen\run_qwen.py --pairs xian_data_prep\outputs\upworthy_test.csv --shards data\shards\upworthy_test_shards.csv --out-dir results\test\qwen --methods reasoning --greedy-only %*
-%PY% qwen\run_qwen.py --pairs reddit\reddit_pairs.csv --shards data\shards\reddit_shards.csv --out-dir results\reddit\qwen --methods reasoning --greedy-only %*
+%PY% qwen\run_qwen_greedy.py --pairs xian_data_prep\outputs\upworthy_test.csv --shards data\shards\upworthy_test_shards.csv --out-dir results\test\qwen --methods reasoning %*
+%PY% qwen\run_qwen_greedy.py --pairs reddit\reddit_pairs.csv --shards data\shards\reddit_shards.csv --out-dir results\reddit\qwen --methods reasoning %*
 
 powercfg /change standby-timeout-ac 30
 echo Finished. Results are in results\test\qwen and results\reddit\qwen

@@ -190,7 +190,7 @@ def run(a) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     for method in a.methods:
         mcfg = cfg["methods"][method]
-        n_samples = 0 if a.greedy_only else mcfg["samples"]
+        n_samples = mcfg["samples"]
         shards = sorted({p["shard"] for p in pairs})
         files = {s: out_dir / f"results_{safe(s)}_{safe(model)}_{method}.jsonl" for s in shards}
         expected = {"protocol_sha256": cfg["_protocol_sha256"], "model_digest": cfg["model_digest"],
@@ -277,8 +277,6 @@ def main(argv=None):
     ap.add_argument("--runner", default="gaeun")
     ap.add_argument("--limit", type=int, default=0, help="only the first N pairs (for a quick test)")
     ap.add_argument("--progress-every", type=int, default=50)
-    ap.add_argument("--greedy-only", action="store_true",
-                    help="run only the greedy call (sample_idx 0) for each pair and order; skip repeated samples")
     ap.add_argument("--keep-thinking", action="store_true", help="also save the reasoning text")
     ap.add_argument("--smoke", action="store_true", help="one test call, then exit")
     ap.add_argument("--dry-run", action="store_true", help="verify and render prompts without contacting a model")
