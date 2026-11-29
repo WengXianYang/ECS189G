@@ -23,9 +23,21 @@ Pairs: `xian_data_prep/outputs/upworthy_test.csv`
 | claude-haiku-5-5 | zero_shot | stated      | 1543 |     0.5515 |      0.5266 |      0.5762 |            0.6364 |             440 |  0.2462 | 0.0163 |  0.5451 | 0.4128 |      0.5586 |                    0.0016 |
 | embedding        | baseline  | prob        | 1543 |     0.5301 |      0.5052 |      0.5549 |            0.5591 |             440 |  0.3015 | 0.1535 |  0.4965 | 0.4785 |      0.6833 |                    0.0018 |
 | features         | baseline  | prob        | 1543 |     0.5068 |      0.4819 |      0.5317 |            0.5159 |             440 |  0.2659 | 0.1026 |  0.5084 | 0.4759 |      0.6071 |                    0.0019 |
+| qwen3.6:35b      | few_shot  | combined    | 1543 |     0.5762 |      0.5513 |      0.6006 |            0.6682 |             440 |  0.2602 | 0.1221 |  0.5662 | 0.3683 |      0.6983 |                    0.0014 |
+| qwen3.6:35b      | few_shot  | consistency | 1543 |     0.5742 |      0.5494 |      0.5987 |            0.6636 |             440 |  0.2922 | 0.1984 |  0.5666 | 0.3708 |      0.7726 |                    0.0014 |
+| qwen3.6:35b      | few_shot  | stated      | 1543 |     0.5645 |      0.5396 |      0.589  |            0.6477 |             440 |  0.2466 | 0.0618 |  0.568  | 0.3802 |      0.6257 |                    0.0015 |
+| qwen3.6:35b      | zero_shot | combined    | 1543 |     0.571  |      0.5461 |      0.5955 |            0.675  |             440 |  0.2775 | 0.1665 |  0.5492 | 0.3913 |      0.7287 |                    0.0014 |
+| qwen3.6:35b      | zero_shot | consistency | 1543 |     0.5723 |      0.5474 |      0.5967 |            0.675  |             440 |  0.3108 | 0.2201 |  0.5466 | 0.3915 |      0.7924 |                    0.0014 |
+| qwen3.6:35b      | zero_shot | stated      | 1543 |     0.558  |      0.5331 |      0.5826 |            0.6614 |             440 |  0.2593 | 0.1103 |  0.5542 | 0.4074 |      0.6664 |                    0.0014 |
+| qwen3.8:27b      | reasoning | combined    | 1543 |     0.5813 |      0.5565 |      0.6057 |            0.6477 |             440 |  0.2882 | 0.202  |  0.535  | 0.3792 |      0.7582 |                    0.0014 |
+| qwen3.8:27b      | reasoning | consistency | 1543 |     0.569  |      0.5442 |      0.5935 |            0.6318 |             440 |  0.3798 | 0.3286 |  0.5269 | 0.4192 |      0.895  |                    0.0015 |
+| qwen3.8:27b      | reasoning | stated      | 1543 |     0.5813 |      0.5565 |      0.6057 |            0.6477 |             440 |  0.2454 | 0.0592 |  0.5354 | 0.379  |      0.6213 |                    0.0014 |
 | qwen3:14b        | few_shot  | combined    | 1543 |     0.5399 |      0.5149 |      0.5646 |            0.6477 |             440 |  0.2847 | 0.1614 |  0.5337 | 0.4379 |      0.7013 |                    0.0016 |
 | qwen3:14b        | few_shot  | consistency | 1543 |     0.545  |      0.5201 |      0.5697 |            0.6318 |             440 |  0.3442 | 0.2521 |  0.5245 | 0.4339 |      0.7965 |                    0.0016 |
 | qwen3:14b        | few_shot  | stated      | 1543 |     0.5392 |      0.5143 |      0.564  |            0.625  |             440 |  0.255  | 0.0687 |  0.5317 | 0.4446 |      0.6077 |                    0.0016 |
+| qwen3:14b        | reasoning | combined    | 1543 |     0.5561 |      0.5312 |      0.5807 |            0.6205 |             440 |  0.305  | 0.2193 |  0.5193 | 0.4249 |      0.7544 |                    0.0016 |
+| qwen3:14b        | reasoning | consistency | 1543 |     0.545  |      0.5201 |      0.5697 |            0.5955 |             440 |  0.3932 | 0.3315 |  0.5208 | 0.4407 |      0.8746 |                    0.0017 |
+| qwen3:14b        | reasoning | stated      | 1543 |     0.5561 |      0.5312 |      0.5807 |            0.6205 |             440 |  0.257  | 0.0954 |  0.5195 | 0.4248 |      0.6342 |                    0.0016 |
 | qwen3:14b        | zero_shot | combined    | 1543 |     0.5541 |      0.5292 |      0.5788 |            0.6341 |             440 |  0.2951 | 0.1937 |  0.5427 | 0.4186 |      0.7478 |                    0.0016 |
 | qwen3:14b        | zero_shot | consistency | 1543 |     0.5509 |      0.526  |      0.5755 |            0.6318 |             440 |  0.3519 | 0.2846 |  0.5491 | 0.4252 |      0.8354 |                    0.0016 |
 | qwen3:14b        | zero_shot | stated      | 1543 |     0.5554 |      0.5305 |      0.58   |            0.6295 |             440 |  0.262  | 0.1073 |  0.5327 | 0.4252 |      0.6622 |                    0.0016 |
@@ -39,7 +51,11 @@ Pairs: `xian_data_prep/outputs/upworthy_test.csv`
 | claude-haiku-5-5 | few_shot  |    1543 |              0.6241 |              0.397  |
 | claude-haiku-5-5 | reasoning |    1543 |              0.7861 |              0.452  |
 | claude-haiku-5-5 | zero_shot |    1543 |              0.6863 |              0.4514 |
+| qwen3.6:35b      | few_shot  |    1543 |              0.6857 |              0.5347 |
+| qwen3.6:35b      | zero_shot |    1543 |              0.6954 |              0.4507 |
+| qwen3.8:27b      | reasoning |    1543 |              0.79   |              0.4734 |
 | qwen3:14b        | few_shot  |    1543 |              0.6286 |              0.4621 |
+| qwen3:14b        | reasoning |    1543 |              0.7492 |              0.5366 |
 | qwen3:14b        | zero_shot |    1543 |              0.6753 |              0.4744 |
 
 ## Skipping policy (tau chosen on dev, target accuracy 0.8)
@@ -63,9 +79,21 @@ Pairs: `xian_data_prep/outputs/upworthy_test.csv`
 | claude-haiku-5-5 | zero_shot | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | embedding        | baseline  | prob        |          0.8 |   0.50031 |    1       |              1543 |         0.53014 |              0.00183 |           0.00183 |             1       |
 | features         | baseline  | prob        |          0.8 |   0.73446 |    0.1173  |               181 |         0.59116 |              0.00142 |           0.00017 |             0.1173  |
+| qwen3.6:35b      | few_shot  | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.6:35b      | few_shot  | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.6:35b      | few_shot  | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.6:35b      | zero_shot | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.6:35b      | zero_shot | consistency |          0.8 |   1       |    0.28451 |               439 |         0.64009 |              0.00116 |           0.00033 |             0.28451 |
+| qwen3.6:35b      | zero_shot | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.8:27b      | reasoning | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.8:27b      | reasoning | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3.8:27b      | reasoning | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3:14b        | few_shot  | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3:14b        | few_shot  | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3:14b        | few_shot  | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3:14b        | reasoning | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3:14b        | reasoning | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
+| qwen3:14b        | reasoning | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3:14b        | zero_shot | combined    |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3:14b        | zero_shot | consistency |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
 | qwen3:14b        | zero_shot | stated      |          0.8 | inf       |    0       |                 0 |       nan       |            nan       |           0       |             0       |
