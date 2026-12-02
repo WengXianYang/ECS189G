@@ -28,7 +28,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegressionCV
-from sklearn.model_selection import cross_val_score
+from sklearn.model_selection import StratifiedKFold, cross_val_predict, cross_val_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
@@ -247,7 +247,11 @@ def run(args) -> None:
         print(f"    {feat:30s}  {c:+.4f}  {bar}")
 
     # ── Predict ───────────────────────────────────────────────────────────
-    p_A_dev  = pipe.predict_proba(X_dev)[:, 1]
+    # Dev predictions are out-of-fold: each dev pair is scored by a model that did not train on it.
+    # They are used to choose the skip threshold, so in-sample predictions (which are overfit)
+    # would pick a threshold that does not hold on test.
+    folds    = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    p_A_dev  = cross_val_predict(build_pipeline(), X_dev, y_dev, cv=folds, method="predict_proba")[:, 1]
     p_A_test = pipe.predict_proba(X_test)[:, 1]
 
     save_predictions(dev_df["test_id"],  p_A_dev,  out_dir / "features_dev.csv")

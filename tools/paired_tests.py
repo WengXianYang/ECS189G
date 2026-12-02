@@ -3,7 +3,11 @@
 Exact McNemar test (two-sided binomial on discordant pairs) on per-pair correctness, using the
 'stated' signal for LLMs and 'prob' for baselines. Holm correction within each comparison family.
 
-Usage: python tools/paired_tests.py reports/final_test/scored_pairs.csv --out reports/final_test/paired_tests.csv
+The reference row for the "reference vs others" family is chosen on DEV (the most accurate row in a
+dev summary.csv), never from the outcomes being tested, so the Holm correction stays valid.
+
+Usage: python tools/paired_tests.py reports/final_test/scored_pairs.csv --dev-summary <dev summary.csv> \
+           --out reports/final_test/paired_tests.csv
 """
 import argparse
 from scipy.stats import binomtest
@@ -31,14 +35,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("scored")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--dev-summary", required=True, help="summary.csv from tools/metrics.py run on dev")
     a = ap.parse_args()
     d = pd.read_csv(a.scored)
     d = d[d.signal.isin(["stated", "prob"])]
     d["row"] = d.model + " / " + d.method
     wide = d.pivot_table(index="pair_id", columns="row", values="correct").dropna()
     rows = wide.columns.tolist()
-    best = max(rows, key=lambda r: wide[r].mean())
-    fam1 = [dict(compare(wide, best, r), family="best vs others") for r in rows if r != best]
+    ds = pd.read_csv(a.dev_summary)
+    ds = ds[ds.signal.isin(["stated", "prob"])].copy()
+    ds["row"] = ds.model + " / " + ds.method
+    ds = ds[ds.row.isin(rows)].sort_values("accuracy", ascending=False)
+    best = ds.row.iloc[0]
+    print(f"reference row (chosen on dev, accuracy {ds.accuracy.iloc[0]:.3f}): {best}")
+    fam1 = [dict(compare(wide, best, r), family="dev-chosen reference vs others") for r in rows if r != best]
     fam2 = []
     for m in sorted({r.split(" / ")[0] for r in rows}):
         rs, zs = f"{m} / reasoning", f"{m} / zero_shot"

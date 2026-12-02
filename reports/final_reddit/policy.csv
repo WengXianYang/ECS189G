@@ -1,7 +1,7 @@
 model,method,signal,target_acc,tau,coverage,n_skipped_tests,selective_acc,regret_per_skipped,regret_per_pair,tests_saved_share
-claude-fable-5-2,few_shot,combined,0.8,0.825,0.014,7,0.7142857142857143,3.857142857142857,0.054,0.014
+claude-fable-5-2,few_shot,combined,0.8,0.8300000000000001,0.008,4,0.75,2.0,0.016,0.008
 claude-fable-5-2,few_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
-claude-fable-5-2,few_shot,stated,0.8,0.65,0.014,7,0.7142857142857143,3.857142857142857,0.054,0.014
+claude-fable-5-2,few_shot,stated,0.8,0.66,0.008,4,0.75,2.0,0.016,0.008
 claude-fable-5-2,zero_shot,combined,0.8,0.8375,0.01,5,0.8,1.6,0.016,0.01
 claude-fable-5-2,zero_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 claude-fable-5-2,zero_shot,stated,0.8,0.675,0.01,5,0.8,1.6,0.016,0.01
@@ -14,8 +14,8 @@ claude-haiku-5-5,reasoning,stated,0.8,inf,0.0,0,,,0.0,0.0
 claude-haiku-5-5,zero_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
 claude-haiku-5-5,zero_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 claude-haiku-5-5,zero_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
-embedding,baseline,prob,0.8,0.500314,0.998,499,0.5150300601202404,226.90180360721442,226.448,0.998
-features,baseline,prob,0.8,0.7344550000000001,0.242,121,0.5785123966942148,163.1404958677686,39.48,0.242
+embedding,baseline,prob,0.8,inf,0.0,0,,,0.0,0.0
+features,baseline,prob,0.8,inf,0.0,0,,,0.0,0.0
 gpt-6-luna,few_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
 gpt-6-luna,few_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 gpt-6-luna,few_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
@@ -26,7 +26,7 @@ qwen3.6:35b,few_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,few_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,few_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,zero_shot,combined,0.8,inf,0.0,0,,,0.0,0.0
-qwen3.6:35b,zero_shot,consistency,0.8,1.0,0.296,148,0.5405405405405406,174.5608108108108,51.67,0.296
+qwen3.6:35b,zero_shot,consistency,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.6:35b,zero_shot,stated,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.8:27b,reasoning,combined,0.8,inf,0.0,0,,,0.0,0.0
 qwen3.8:27b,reasoning,consistency,0.8,inf,0.0,0,,,0.0,0.0

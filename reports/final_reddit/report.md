@@ -21,7 +21,7 @@ Pairs: `reddit/reddit_pairs.csv`
 | claude-haiku-5-5 | zero_shot | combined    | 500 |      0.512 |      0.4683 |      0.5556 |               nan |               0 |  0.3074 | 0.2161 |  0.507  | 0.4822 |      0.7173 |                   208.518 |
 | claude-haiku-5-5 | zero_shot | consistency | 500 |      0.498 |      0.4544 |      0.5417 |               nan |               0 |  0.42   | 0.37   |  0.52   | 0.4988 |      0.866  |                   211.446 |
 | claude-haiku-5-5 | zero_shot | stated      | 500 |      0.504 |      0.4603 |      0.5476 |               nan |               0 |  0.2552 | 0.0656 |  0.5171 | 0.4837 |      0.5689 |                   216.236 |
-| embedding        | baseline  | prob        | 500 |      0.514 |      0.4703 |      0.5575 |               nan |               0 |  0.2902 | 0.1405 |  0.5046 | 0.4899 |      0.6494 |                   226.486 |
+| embedding        | baseline  | prob        | 500 |      0.534 |      0.4902 |      0.5773 |               nan |               0 |  0.3295 | 0.2495 |  0.5099 | 0.469  |      0.7797 |                   219.624 |
 | features         | baseline  | prob        | 500 |      0.5   |      0.4563 |      0.5437 |               nan |               0 |  0.2757 | 0.1515 |  0.5534 | 0.4589 |      0.6515 |                   244.256 |
 | gpt-6-luna       | few_shot  | combined    | 500 |      0.488 |      0.4444 |      0.5317 |               nan |               0 |  0.3113 | 0.2321 |  0.5287 | 0.4797 |      0.7201 |                   213.736 |
 | gpt-6-luna       | few_shot  | consistency | 500 |      0.488 |      0.4444 |      0.5317 |               nan |               0 |  0.44   | 0.396  |  0.5224 | 0.4866 |      0.884  |                   200.146 |
@@ -68,48 +68,48 @@ Pairs: `reddit/reddit_pairs.csv`
 
 ## Skipping policy (tau chosen on dev, target accuracy 0.8)
 
-| model            | method    | signal      |   target_acc |       tau |   coverage |   n_skipped_tests |   selective_acc |   regret_per_skipped |   regret_per_pair |   tests_saved_share |
-|:-----------------|:----------|:------------|-------------:|----------:|-----------:|------------------:|----------------:|---------------------:|------------------:|--------------------:|
-| claude-fable-5-2 | few_shot  | combined    |          0.8 |   0.825   |      0.014 |                 7 |         0.71429 |              3.85714 |             0.054 |               0.014 |
-| claude-fable-5-2 | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-fable-5-2 | few_shot  | stated      |          0.8 |   0.65    |      0.014 |                 7 |         0.71429 |              3.85714 |             0.054 |               0.014 |
-| claude-fable-5-2 | zero_shot | combined    |          0.8 |   0.8375  |      0.01  |                 5 |         0.8     |              1.6     |             0.016 |               0.01  |
-| claude-fable-5-2 | zero_shot | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-fable-5-2 | zero_shot | stated      |          0.8 |   0.675   |      0.01  |                 5 |         0.8     |              1.6     |             0.016 |               0.01  |
-| claude-haiku-5-5 | few_shot  | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | few_shot  | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | reasoning | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | reasoning | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | reasoning | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | zero_shot | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | zero_shot | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| claude-haiku-5-5 | zero_shot | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| embedding        | baseline  | prob        |          0.8 |   0.50031 |      0.998 |               499 |         0.51503 |            226.902   |           226.448 |               0.998 |
-| features         | baseline  | prob        |          0.8 |   0.73446 |      0.242 |               121 |         0.57851 |            163.141   |            39.48  |               0.242 |
-| gpt-6-luna       | few_shot  | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| gpt-6-luna       | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| gpt-6-luna       | few_shot  | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| gpt-6-luna       | zero_shot | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| gpt-6-luna       | zero_shot | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| gpt-6-luna       | zero_shot | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.6:35b      | few_shot  | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.6:35b      | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.6:35b      | few_shot  | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.6:35b      | zero_shot | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.6:35b      | zero_shot | consistency |          0.8 |   1       |      0.296 |               148 |         0.54054 |            174.561   |            51.67  |               0.296 |
-| qwen3.6:35b      | zero_shot | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.8:27b      | reasoning | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.8:27b      | reasoning | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3.8:27b      | reasoning | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | few_shot  | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | few_shot  | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | few_shot  | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | reasoning | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | reasoning | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | reasoning | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | zero_shot | combined    |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | zero_shot | consistency |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
-| qwen3:14b        | zero_shot | stated      |          0.8 | inf       |      0     |                 0 |       nan       |            nan       |             0     |               0     |
+| model            | method    | signal      |   target_acc |      tau |   coverage |   n_skipped_tests |   selective_acc |   regret_per_skipped |   regret_per_pair |   tests_saved_share |
+|:-----------------|:----------|:------------|-------------:|---------:|-----------:|------------------:|----------------:|---------------------:|------------------:|--------------------:|
+| claude-fable-5-2 | few_shot  | combined    |          0.8 |   0.83   |      0.008 |                 4 |            0.75 |                  2   |             0.016 |               0.008 |
+| claude-fable-5-2 | few_shot  | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-fable-5-2 | few_shot  | stated      |          0.8 |   0.66   |      0.008 |                 4 |            0.75 |                  2   |             0.016 |               0.008 |
+| claude-fable-5-2 | zero_shot | combined    |          0.8 |   0.8375 |      0.01  |                 5 |            0.8  |                  1.6 |             0.016 |               0.01  |
+| claude-fable-5-2 | zero_shot | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-fable-5-2 | zero_shot | stated      |          0.8 |   0.675  |      0.01  |                 5 |            0.8  |                  1.6 |             0.016 |               0.01  |
+| claude-haiku-5-5 | few_shot  | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | few_shot  | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | few_shot  | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | reasoning | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | reasoning | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | reasoning | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | zero_shot | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | zero_shot | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| claude-haiku-5-5 | zero_shot | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| embedding        | baseline  | prob        |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| features         | baseline  | prob        |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| gpt-6-luna       | few_shot  | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| gpt-6-luna       | few_shot  | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| gpt-6-luna       | few_shot  | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| gpt-6-luna       | zero_shot | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| gpt-6-luna       | zero_shot | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| gpt-6-luna       | zero_shot | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.6:35b      | few_shot  | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.6:35b      | few_shot  | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.6:35b      | few_shot  | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.6:35b      | zero_shot | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.6:35b      | zero_shot | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.6:35b      | zero_shot | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.8:27b      | reasoning | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.8:27b      | reasoning | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3.8:27b      | reasoning | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | few_shot  | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | few_shot  | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | few_shot  | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | reasoning | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | reasoning | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | reasoning | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | zero_shot | combined    |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | zero_shot | consistency |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
+| qwen3:14b        | zero_shot | stated      |          0.8 | inf      |      0     |                 0 |          nan    |                nan   |             0     |               0     |
 
 Figures: reliability.png, risk_coverage.png
