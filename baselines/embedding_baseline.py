@@ -39,7 +39,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LogisticRegressionCV
-from sklearn.model_selection import cross_val_score
+from sklearn.model_selection import StratifiedKFold, cross_val_predict, cross_val_score
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
@@ -87,14 +87,17 @@ def embed_google(texts: list[str], model: str = "models/text-embedding-004") -> 
     return np.array(all_embs, dtype=np.float32)
 
 
-def embed_local(texts: list[str], **_) -> np.ndarray:
+def embed_local(texts: list[str], fit_texts: list[str] | None = None, **_) -> np.ndarray:
     """TF-IDF bag-of-words embeddings — no API key, good for offline testing.
     Lower accuracy expected (~52-55%) but enough to test the pipeline.
+    The vocabulary and IDF weights are fitted on `fit_texts` only (the dev headlines), so no
+    test or Reddit text leaks into the features.
     """
     from sklearn.feature_extraction.text import TfidfVectorizer
-    print("  using local TF-IDF (no API key required)", flush=True)
+    print("  using local TF-IDF (no API key required), fitted on dev headlines only", flush=True)
     vec = TfidfVectorizer(max_features=4096, sublinear_tf=True, ngram_range=(1, 2))
-    mat = vec.fit_transform(texts).toarray()
+    vec.fit(fit_texts if fit_texts is not None else texts)
+    mat = vec.transform(texts).toarray()
     return mat.astype(np.float32)
 
 
@@ -213,7 +216,7 @@ def run(args) -> None:
           f"({len(texts)} total, {len(texts)-len(unique_texts)} duplicates saved)...")
     t0         = time.time()
     all_embs   = embed_fn(unique_texts, model_name) if provider_name != "local" \
-                 else embed_fn(unique_texts)
+                 else embed_fn(unique_texts, fit_texts=list(dev_df["headline_A"]) + list(dev_df["headline_B"]))
     print(f"  embedding done in {time.time()-t0:.1f}s  shape={all_embs.shape}")
 
     def get_embs(text_list: list[str]) -> np.ndarray:
@@ -246,8 +249,11 @@ def run(args) -> None:
           f"(note: overestimates; use CV above for reporting)")
 
     # ── Predict ───────────────────────────────────────────────────────────
-    p_A_dev  = pipe.predict_proba(X_dev)[:, 1]   # class-1 = A wins
-    p_A_test = pipe.predict_proba(X_test)[:, 1]
+    # Dev predictions are out-of-fold (each dev pair scored by a model that did not train on it);
+    # they choose the skip threshold, and in-sample predictions here are ~99% accurate (overfit).
+    folds    = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    p_A_dev  = cross_val_predict(build_pipeline(), X_dev, y_dev, cv=folds, method="predict_proba")[:, 1]
+    p_A_test = pipe.predict_proba(X_test)[:, 1]   # class-1 = A wins
 
     save_predictions(dev_df["test_id"],  p_A_dev,  out_dir / "embedding_dev.csv")
     save_predictions(test_df["test_id"], p_A_test, out_dir / "embedding_test.csv")

@@ -1,0 +1,14 @@
+model,method,pairs,order_consistency,picked_first_rate
+claude-fable-5-2,few_shot,500,0.814,0.521
+claude-fable-5-2,zero_shot,500,0.824,0.5
+claude-haiku-5-5,few_shot,500,0.654,0.337
+claude-haiku-5-5,reasoning,500,0.81,0.451
+claude-haiku-5-5,zero_shot,500,0.726,0.423
+gpt-6-luna,few_shot,500,0.768,0.442
+gpt-6-luna,zero_shot,500,0.802,0.453
+qwen3.6:35b,few_shot,500,0.792,0.5
+qwen3.6:35b,zero_shot,500,0.784,0.496
+qwen3.8:27b,reasoning,500,0.748,0.504
+qwen3:14b,few_shot,500,0.622,0.349
+qwen3:14b,reasoning,500,0.7775551102204409,0.454
+qwen3:14b,zero_shot,500,0.712,0.408

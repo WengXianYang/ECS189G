@@ -158,13 +158,19 @@ def summarize(d: pd.DataFrame) -> dict:
 
 # ---------------------------------------------------------------- skipping policy
 def choose_threshold(dev: pd.DataFrame, target_acc: float, min_n: int = 20) -> float:
-    """Lowest tau whose dev selective accuracy >= target with at least min_n pairs covered."""
-    rc = risk_coverage(dev)
-    rc["n"] = np.arange(1, len(rc) + 1)
-    ok = rc[(1 - rc["risk"] >= target_acc) & (rc["n"] >= min_n)]
-    if ok.empty:
-        return np.inf  # never skip
-    return float(ok.iloc[-1]["threshold"])
+    """Lowest tau whose dev selective accuracy >= target with at least min_n pairs covered.
+
+    Evaluated exactly as apply_policy() ships pairs (conf >= tau), so every pair tied at a
+    confidence value is counted together. (An earlier version scored row prefixes of the sorted
+    frame, which could split a tie group and report a threshold whose real accuracy was lower.)
+    """
+    d = dev.dropna(subset=["conf"])
+    best = np.inf  # never skip
+    for tau in np.sort(d["conf"].unique())[::-1]:
+        shipped = d[d["conf"] >= tau]
+        if len(shipped) >= min_n and shipped["correct"].mean() >= target_acc:
+            best = float(tau)
+    return best
 
 
 def apply_policy(d: pd.DataFrame, tau: float) -> dict:
