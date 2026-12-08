@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/WengXianYang/ECS189G",
+  "source_checkout": "a28bda8941577585ba3444c5e9d259f15363a03b",
+  "splits": {
+    "dev": {
+      "source": "data/prompt_dev.csv",
+      "file": "data/upworthy_dev_scoring.csv",
+      "rows": 379,
+      "sha256": "84e377f95a7534b0a908b07ff11007d400b70943abcacf3f819e08caa9c26253"
+    },
+    "dev_full": {
+      "source": "xian_data_prep/outputs/upworthy_dev.csv",
+      "file": "data/upworthy_dev_full.csv",
+      "rows": 386,
+      "sha256": "2b14a8c8cac2f8ff075f06c8e21a9e575c07a7276a01dce89bd91eae707eafbe"
+    },
+    "test": {
+      "source": "xian_data_prep/outputs/upworthy_test.csv",
+      "file": "data/upworthy_test.csv",
+      "rows": 1543,
+      "sha256": "cf4bad68874fb42c7f01dfb87651fa95b0dc57fc17ec058286141a846a8417d3"
+    }
+  }
+}
