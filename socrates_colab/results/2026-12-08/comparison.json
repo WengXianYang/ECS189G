@@ -1,0 +1,20 @@
+{
+  "selected_persona_id": "p01",
+  "verified_total_predictions": 12236,
+  "dev_run_id": "e1b7c7879fa24df87ad10bc2a0eecc80954bf89b303c5ccef8fb940ed9e2edbd",
+  "test_run_id": "2dd4ea7e91c44a3bc9f4080e4dbfc1f531e233f5a12cfd0af52a19d6bb01e2e2",
+  "test_pairs": 1543,
+  "selected_correct": 799,
+  "control_correct": 797,
+  "selected_accuracy": 0.5178224238496435,
+  "control_accuracy": 0.5165262475696695,
+  "difference_percentage_points": 0.12961762799740764,
+  "paired_counts": {
+    "both_correct": 501,
+    "selected_only_correct": 298,
+    "control_only_correct": 296,
+    "both_wrong": 448
+  },
+  "exact_two_sided_mcnemar_p": 0.9672761754727329,
+  "comparison_definition": "Named selected-persona vs control final pair predictions, including the original group-specific hash tie breaks."
+}

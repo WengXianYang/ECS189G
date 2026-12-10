@@ -79,7 +79,7 @@ runs/<dev-or-test>/<configuration-fingerprint>/
   summary.json              Statistics and completion counts
 ```
 
-Checkpoints and manifests are authoritative; summaries may lag while inference is running. Section 6 exports them at stage completion and on ordinary interruptions when Drive is available. Section 7 refreshes and displays them. Download results through the printed Drive links. Generated outputs, archives, backups and notebook caches are ignored by Git.
+Checkpoints and manifests are authoritative; summaries may lag while inference is running. Section 6 exports them at stage completion and on ordinary interruptions when Drive is available. Section 7 refreshes and displays them. Download results through the printed Drive links. Live `runs/` outputs, archives, backups and notebook caches are ignored by Git. The audited completed dev/test snapshot and findings are committed separately under [results/](results/README.md).
 
 ## Errors and rate limits
 
@@ -100,6 +100,16 @@ python -m unittest discover -s socrates_colab/tests -v
 ```
 
 The standard-library tests use a fake predictor and fake Drive transport. They cover checksums, label exclusion, answer-order mapping, partial results, closed batches, hard process exit, lost upload responses, rate-limit backoff, retry exhaustion, dev selection, and resuming test without repeating dev. They do not execute live GPU inference or Google authentication. The notebook's API preflight and optional 20-call reconnect smoke test provide live storage validation.
+
+## Completed run and findings
+
+The [completed 2026-12-08 dev and test results](results/README.md) include all 12,236 raw predictions, original summaries, selection, manifests, environment records, and checksum provenance. The selected persona achieved 51.78% test accuracy (799/1,543), versus 51.65% for control (797/1,543); the paired difference was not significant (exact McNemar p = 0.967). Strong answer-order sensitivity and group-specific tie-breaking are documented alongside these scores.
+
+Verify the archive and regenerate the comparison without a GPU or network:
+
+```shell
+python -B socrates_colab/results/verify_results.py
+```
 
 ## Sources
 
