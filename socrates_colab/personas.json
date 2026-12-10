@@ -1,0 +1,266 @@
+{
+  "description": "Twenty manually specified synthetic profiles for a controlled diversity experiment. Not real people, not sampled from Census, and not representative of Upworthy readers. Ages refer to the imagined reader at exposure; no period-specific behavior is asserted.",
+  "weighting": "Equal weights. Geographic, age and other choices are experimental assumptions, not estimated population shares.",
+  "personas": [
+    {
+      "id": "p01",
+      "kind": "persona",
+      "profile": {
+        "age": 19,
+        "gender": "Woman",
+        "location": "Boston, Massachusetts",
+        "region": "Northeast",
+        "area_type": "Urban",
+        "education": "Some college",
+        "occupation": "Student"
+      }
+    },
+    {
+      "id": "p02",
+      "kind": "persona",
+      "profile": {
+        "age": 68,
+        "gender": "Man",
+        "location": "rural Arizona",
+        "region": "West",
+        "area_type": "Rural",
+        "education": "High school diploma",
+        "occupation": "Retired postal worker"
+      }
+    },
+    {
+      "id": "p03",
+      "kind": "persona",
+      "profile": {
+        "age": 34,
+        "gender": "Man",
+        "location": "Columbus, Ohio",
+        "region": "Midwest",
+        "area_type": "Suburban",
+        "education": "Bachelor degree",
+        "occupation": "Accountant"
+      }
+    },
+    {
+      "id": "p04",
+      "kind": "persona",
+      "profile": {
+        "age": 52,
+        "gender": "Woman",
+        "location": "Atlanta, Georgia",
+        "region": "South",
+        "area_type": "Urban",
+        "education": "Associate degree",
+        "occupation": "Nurse"
+      }
+    },
+    {
+      "id": "p05",
+      "kind": "persona",
+      "profile": {
+        "age": 26,
+        "gender": "Nonbinary",
+        "location": "Portland, Oregon",
+        "region": "West",
+        "area_type": "Urban",
+        "education": "Bachelor degree",
+        "occupation": "Graphic designer"
+      }
+    },
+    {
+      "id": "p06",
+      "kind": "persona",
+      "profile": {
+        "age": 43,
+        "gender": "Woman",
+        "location": "rural Iowa",
+        "region": "Midwest",
+        "area_type": "Rural",
+        "education": "High school diploma",
+        "occupation": "Farm manager"
+      }
+    },
+    {
+      "id": "p07",
+      "kind": "persona",
+      "profile": {
+        "age": 61,
+        "gender": "Man",
+        "location": "Philadelphia, Pennsylvania",
+        "region": "Northeast",
+        "area_type": "Urban",
+        "education": "Master degree",
+        "occupation": "School administrator"
+      }
+    },
+    {
+      "id": "p08",
+      "kind": "persona",
+      "profile": {
+        "age": 22,
+        "gender": "Woman",
+        "location": "San Antonio, Texas",
+        "region": "South",
+        "area_type": "Suburban",
+        "education": "Some college",
+        "occupation": "Retail associate"
+      }
+    },
+    {
+      "id": "p09",
+      "kind": "persona",
+      "profile": {
+        "age": 37,
+        "gender": "Man",
+        "location": "Seattle, Washington",
+        "region": "West",
+        "area_type": "Urban",
+        "education": "Bachelor degree",
+        "occupation": "Software developer"
+      }
+    },
+    {
+      "id": "p10",
+      "kind": "persona",
+      "profile": {
+        "age": 75,
+        "gender": "Woman",
+        "location": "rural Maine",
+        "region": "Northeast",
+        "area_type": "Rural",
+        "education": "Associate degree",
+        "occupation": "Retired bookkeeper"
+      }
+    },
+    {
+      "id": "p11",
+      "kind": "persona",
+      "profile": {
+        "age": 29,
+        "gender": "Woman",
+        "location": "Detroit, Michigan",
+        "region": "Midwest",
+        "area_type": "Urban",
+        "education": "Vocational certificate",
+        "occupation": "Electrician"
+      }
+    },
+    {
+      "id": "p12",
+      "kind": "persona",
+      "profile": {
+        "age": 47,
+        "gender": "Man",
+        "location": "rural North Carolina",
+        "region": "South",
+        "area_type": "Rural",
+        "education": "High school diploma",
+        "occupation": "Delivery driver"
+      }
+    },
+    {
+      "id": "p13",
+      "kind": "persona",
+      "profile": {
+        "age": 58,
+        "gender": "Woman",
+        "location": "Sacramento, California",
+        "region": "West",
+        "area_type": "Suburban",
+        "education": "Master degree",
+        "occupation": "Librarian"
+      }
+    },
+    {
+      "id": "p14",
+      "kind": "persona",
+      "profile": {
+        "age": 31,
+        "gender": "Man",
+        "location": "Newark, New Jersey",
+        "region": "Northeast",
+        "area_type": "Urban",
+        "education": "Associate degree",
+        "occupation": "Medical technician"
+      }
+    },
+    {
+      "id": "p15",
+      "kind": "persona",
+      "profile": {
+        "age": 70,
+        "gender": "Woman",
+        "location": "Madison, Wisconsin",
+        "region": "Midwest",
+        "area_type": "Suburban",
+        "education": "Bachelor degree",
+        "occupation": "Retired teacher"
+      }
+    },
+    {
+      "id": "p16",
+      "kind": "persona",
+      "profile": {
+        "age": 40,
+        "gender": "Nonbinary",
+        "location": "Nashville, Tennessee",
+        "region": "South",
+        "area_type": "Urban",
+        "education": "Bachelor degree",
+        "occupation": "Office manager"
+      }
+    },
+    {
+      "id": "p17",
+      "kind": "persona",
+      "profile": {
+        "age": 24,
+        "gender": "Man",
+        "location": "rural Nevada",
+        "region": "West",
+        "area_type": "Rural",
+        "education": "High school diploma",
+        "occupation": "Warehouse worker"
+      }
+    },
+    {
+      "id": "p18",
+      "kind": "persona",
+      "profile": {
+        "age": 55,
+        "gender": "Woman",
+        "location": "Pittsburgh, Pennsylvania",
+        "region": "Northeast",
+        "area_type": "Suburban",
+        "education": "Vocational certificate",
+        "occupation": "Small business owner"
+      }
+    },
+    {
+      "id": "p19",
+      "kind": "persona",
+      "profile": {
+        "age": 46,
+        "gender": "Man",
+        "location": "Minneapolis, Minnesota",
+        "region": "Midwest",
+        "area_type": "Urban",
+        "education": "Master degree",
+        "occupation": "Civil engineer"
+      }
+    },
+    {
+      "id": "p20",
+      "kind": "persona",
+      "profile": {
+        "age": 64,
+        "gender": "Woman",
+        "location": "Tampa, Florida",
+        "region": "South",
+        "area_type": "Suburban",
+        "education": "Some college",
+        "occupation": "Part-time receptionist"
+      }
+    }
+  ]
+}

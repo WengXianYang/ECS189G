@@ -1,0 +1,7 @@
+# Stable line endings for code whose bytes enter experiment identity.
+* text eol=lf
+# Preserve exact data/profile snapshots, including their existing line endings.
+data/*.csv -text -whitespace
+personas.json -text whitespace=cr-at-eol
+# Keep audited result exports and record checksums byte-identical.
+results/2026-12-08/** -text whitespace=cr-at-eol

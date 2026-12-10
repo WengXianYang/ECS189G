@@ -47,3 +47,12 @@ The dev scoring pool contains 379 pairs after example and near-duplicate
 exclusions. See [prompts/README.md](prompts/README.md) for validation, model digest,
 sampling settings and run commands. Offline checks passed; the live dev pilot
 remains pending on a machine with Ollama and the pinned model.
+
+## Socrates persona simulation in Colab
+
+[socrates_colab/README.md](socrates_colab/README.md) describes the 4-bit Socrates
+14B workflow: seven personas plus a control on development, development-only
+persona selection, and evaluation of the selected persona and control on the
+full Upworthy test split. Closed, Drive-confirmed checkpoints support resuming
+after runtime disconnection. This is an exploratory follow-up with a reader-choice
+prompt and separate outputs; it does not modify the shared Qwen experiment lock.
